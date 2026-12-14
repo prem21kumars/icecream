@@ -21,15 +21,15 @@ pipeline {
 
         // Database settings (connects to mysql-8081 on backend-db-network)
         string(name: 'DB_PORT', defaultValue: '3306', description: 'MySQL port')
-        string(name: 'DB_NAME', defaultValue: 'icecream', description: 'MySQL database name')
-        string(name: 'DB_USER', defaultValue: 'icecream1', description: 'MySQL username')
-        password(name: 'DB_PASS', defaultValue: 'icecream1', description: 'MySQL password')
+        string(name: 'DB_USER', defaultValue: 'dbadmin', description: 'MySQL username')
+        password(name: 'DB_PASS', defaultValue: 'ChooseANewStrongPassword_2026!', description: 'MySQL password')
     }
 
     environment {
         APP_NAME    = 'icecream-backend'
         APP_PORT    = '8003'
         DB_HOST     = 'mysql-8081'
+        DB_NAME     = 'icecream1'
         IMAGE_TAG   = "${env.BUILD_NUMBER}"
         SSH_CRED_ID = 'deploy-ssh-key' // Jenkins SSH Username with private key credential ID (for docker-ssh)
     }
@@ -63,7 +63,7 @@ pipeline {
                     "ENV_APP_PORT=${env.APP_PORT}",
                     "ENV_DB_HOST=${env.DB_HOST}",
                     "ENV_DB_PORT=${params.DB_PORT}",
-                    "ENV_DB_NAME=${params.DB_NAME}",
+                    "ENV_DB_NAME=${env.DB_NAME}",
                     "ENV_DB_USER=${params.DB_USER}",
                     "ENV_DB_PASS=${params.DB_PASS}"
                 ]) {
