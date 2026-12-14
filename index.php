@@ -10,6 +10,12 @@ require_once __DIR__ . '/helpers/Response.php';
 // Handle CORS & Preflight OPTIONS requests
 handleCors();
 
+// Return JSON instead of blank 500 HTML on uncaught exceptions
+set_exception_handler(function (Throwable $e) {
+    error_log("Unhandled exception: " . $e->getMessage() . " in " . $e->getFile() . ":" . $e->getLine());
+    Response::error($e->getMessage(), 500);
+});
+
 // Controllers
 require_once __DIR__ . '/controllers/CustomerController.php';
 require_once __DIR__ . '/controllers/VendorController.php';
