@@ -1,0 +1,12 @@
+# Exclude non-runtime files from Docker build context
+.git
+.gitignore
+.env
+backend.zip
+logs/*.log
+uploads/*
+!uploads/.gitkeep
+!logs/.gitkeep
+deploy/
+Jenkinsfile
+*.md

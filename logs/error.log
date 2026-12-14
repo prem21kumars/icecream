@@ -1,0 +1,249 @@
+[22-Nov-2026 23:50:08 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function getRequestMethod() in F:\Work\Freelancer\Icecream\App\billapp\backend\index.php:26
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\test_api_endpoints.php(28): include()
+#1 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\index.php on line 26
+[22-Nov-2026 23:51:35 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function getRequestMethod() in F:\Work\Freelancer\Icecream\App\billapp\backend\index.php:26
+Stack trace:
+#0 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\index.php on line 26
+[01-Dec-2026 22:25:33 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function getRequestMethod() in F:\Work\Freelancer\Icecream\App\billapp\backend\index.php:26
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once()
+#1 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\index.php on line 26
+[01-Dec-2026 22:25:33 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function getRequestMethod() in F:\Work\Freelancer\Icecream\App\billapp\backend\index.php:26
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once()
+#1 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\index.php on line 26
+[01-Dec-2026 22:26:12 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function getRequestMethod() in F:\Work\Freelancer\Icecream\App\billapp\backend\index.php:26
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once()
+#1 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\index.php on line 26
+[06-Dec-2026 10:27:44 Asia/Kolkata] Database connection failed on all candidate ports: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[06-Dec-2026 10:27:44 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Database connection failed. Please ensure MySQL is running on port 3306/3307/8080. Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php:46
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\models\BaseModel.php(11): Database::getConnection()
+#1 F:\Work\Freelancer\Icecream\App\billapp\backend\controllers\NotificationController.php(9): BaseModel->__construct()
+#2 F:\Work\Freelancer\Icecream\App\billapp\backend\index.php(137): NotificationController->__construct()
+#3 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once('F:\\Work\\Freelan...')
+#4 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php on line 46
+[06-Dec-2026 10:27:50 Asia/Kolkata] Database connection failed on all candidate ports: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[06-Dec-2026 10:27:50 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Database connection failed. Please ensure MySQL is running on port 3306/3307/8080. Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php:46
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\models\BaseModel.php(11): Database::getConnection()
+#1 F:\Work\Freelancer\Icecream\App\billapp\backend\controllers\SettingsController.php(10): BaseModel->__construct()
+#2 F:\Work\Freelancer\Icecream\App\billapp\backend\index.php(132): SettingsController->__construct()
+#3 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once('F:\\Work\\Freelan...')
+#4 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php on line 46
+[06-Dec-2026 10:27:56 Asia/Kolkata] Database connection failed on all candidate ports: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[06-Dec-2026 10:27:56 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Database connection failed. Please ensure MySQL is running on port 3306/3307/8080. Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php:46
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\models\BaseModel.php(11): Database::getConnection()
+#1 F:\Work\Freelancer\Icecream\App\billapp\backend\controllers\NotificationController.php(9): BaseModel->__construct()
+#2 F:\Work\Freelancer\Icecream\App\billapp\backend\index.php(137): NotificationController->__construct()
+#3 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once('F:\\Work\\Freelan...')
+#4 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php on line 46
+[06-Dec-2026 10:28:03 Asia/Kolkata] Database connection failed on all candidate ports: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[06-Dec-2026 10:28:03 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Database connection failed. Please ensure MySQL is running on port 3306/3307/8080. Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php:46
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\models\BaseModel.php(11): Database::getConnection()
+#1 F:\Work\Freelancer\Icecream\App\billapp\backend\controllers\MasterController.php(10): BaseModel->__construct()
+#2 F:\Work\Freelancer\Icecream\App\billapp\backend\index.php(84): MasterController->__construct()
+#3 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once('F:\\Work\\Freelan...')
+#4 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php on line 46
+[06-Dec-2026 10:28:09 Asia/Kolkata] Database connection failed on all candidate ports: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[06-Dec-2026 10:28:09 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Database connection failed. Please ensure MySQL is running on port 3306/3307/8080. Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php:46
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\models\BaseModel.php(11): Database::getConnection()
+#1 F:\Work\Freelancer\Icecream\App\billapp\backend\controllers\MasterController.php(10): BaseModel->__construct()
+#2 F:\Work\Freelancer\Icecream\App\billapp\backend\index.php(84): MasterController->__construct()
+#3 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once('F:\\Work\\Freelan...')
+#4 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php on line 46
+[06-Dec-2026 10:28:15 Asia/Kolkata] Database connection failed on all candidate ports: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[06-Dec-2026 10:28:15 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Database connection failed. Please ensure MySQL is running on port 3306/3307/8080. Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php:46
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\models\BaseModel.php(11): Database::getConnection()
+#1 F:\Work\Freelancer\Icecream\App\billapp\backend\controllers\ProductionController.php(10): BaseModel->__construct()
+#2 F:\Work\Freelancer\Icecream\App\billapp\backend\index.php(104): ProductionController->__construct()
+#3 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once('F:\\Work\\Freelan...')
+#4 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php on line 46
+[06-Dec-2026 10:28:21 Asia/Kolkata] Database connection failed on all candidate ports: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[06-Dec-2026 10:28:21 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Database connection failed. Please ensure MySQL is running on port 3306/3307/8080. Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php:46
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\models\BaseModel.php(11): Database::getConnection()
+#1 F:\Work\Freelancer\Icecream\App\billapp\backend\controllers\SalesController.php(10): BaseModel->__construct()
+#2 F:\Work\Freelancer\Icecream\App\billapp\backend\index.php(110): SalesController->__construct()
+#3 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once('F:\\Work\\Freelan...')
+#4 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php on line 46
+[06-Dec-2026 10:28:27 Asia/Kolkata] Database connection failed on all candidate ports: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[06-Dec-2026 10:28:27 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Database connection failed. Please ensure MySQL is running on port 3306/3307/8080. Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php:46
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\models\BaseModel.php(11): Database::getConnection()
+#1 F:\Work\Freelancer\Icecream\App\billapp\backend\controllers\InvoiceController.php(10): BaseModel->__construct()
+#2 F:\Work\Freelancer\Icecream\App\billapp\backend\index.php(115): InvoiceController->__construct()
+#3 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once('F:\\Work\\Freelan...')
+#4 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php on line 46
+[10-Dec-2026 22:43:28 Asia/Kolkata] Database connection failed for 31.220.77.166 on port 3306: SQLSTATE[HY000] [2002] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+[10-Dec-2026 22:43:28 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Database connection failed (31.220.77.166:3306). Error: SQLSTATE[HY000] [2002] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php:52
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\models\BaseModel.php(11): Database::getConnection()
+#1 F:\Work\Freelancer\Icecream\App\billapp\backend\controllers\NotificationController.php(9): BaseModel->__construct()
+#2 F:\Work\Freelancer\Icecream\App\billapp\backend\index.php(137): NotificationController->__construct()
+#3 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once('F:\\Work\\Freelan...')
+#4 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php on line 52
+[10-Dec-2026 22:43:34 Asia/Kolkata] Database connection failed for 31.220.77.166 on port 3306: SQLSTATE[HY000] [2002] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+[10-Dec-2026 22:43:34 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Database connection failed (31.220.77.166:3306). Error: SQLSTATE[HY000] [2002] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php:52
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\models\BaseModel.php(11): Database::getConnection()
+#1 F:\Work\Freelancer\Icecream\App\billapp\backend\controllers\SettingsController.php(10): BaseModel->__construct()
+#2 F:\Work\Freelancer\Icecream\App\billapp\backend\index.php(132): SettingsController->__construct()
+#3 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once('F:\\Work\\Freelan...')
+#4 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php on line 52
+[10-Dec-2026 22:43:40 Asia/Kolkata] Database connection failed for 31.220.77.166 on port 3306: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[10-Dec-2026 22:43:40 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Database connection failed (31.220.77.166:3306). Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php:52
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\models\BaseModel.php(11): Database::getConnection()
+#1 F:\Work\Freelancer\Icecream\App\billapp\backend\controllers\NotificationController.php(9): BaseModel->__construct()
+#2 F:\Work\Freelancer\Icecream\App\billapp\backend\index.php(137): NotificationController->__construct()
+#3 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once('F:\\Work\\Freelan...')
+#4 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php on line 52
+[10-Dec-2026 22:43:45 Asia/Kolkata] Database connection failed for 31.220.77.166 on port 3306: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[10-Dec-2026 22:43:45 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Database connection failed (31.220.77.166:3306). Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php:52
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\models\BaseModel.php(11): Database::getConnection()
+#1 F:\Work\Freelancer\Icecream\App\billapp\backend\controllers\SettingsController.php(10): BaseModel->__construct()
+#2 F:\Work\Freelancer\Icecream\App\billapp\backend\index.php(132): SettingsController->__construct()
+#3 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once('F:\\Work\\Freelan...')
+#4 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php on line 52
+[10-Dec-2026 22:43:51 Asia/Kolkata] Database connection failed for 31.220.77.166 on port 3306: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[10-Dec-2026 22:43:51 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Database connection failed (31.220.77.166:3306). Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php:52
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\models\BaseModel.php(11): Database::getConnection()
+#1 F:\Work\Freelancer\Icecream\App\billapp\backend\controllers\MasterController.php(10): BaseModel->__construct()
+#2 F:\Work\Freelancer\Icecream\App\billapp\backend\index.php(84): MasterController->__construct()
+#3 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once('F:\\Work\\Freelan...')
+#4 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php on line 52
+[10-Dec-2026 22:43:56 Asia/Kolkata] Database connection failed for 31.220.77.166 on port 3306: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[10-Dec-2026 22:43:56 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Database connection failed (31.220.77.166:3306). Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php:52
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\models\BaseModel.php(11): Database::getConnection()
+#1 F:\Work\Freelancer\Icecream\App\billapp\backend\controllers\MasterController.php(10): BaseModel->__construct()
+#2 F:\Work\Freelancer\Icecream\App\billapp\backend\index.php(84): MasterController->__construct()
+#3 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once('F:\\Work\\Freelan...')
+#4 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php on line 52
+[10-Dec-2026 22:44:02 Asia/Kolkata] Database connection failed for 31.220.77.166 on port 3306: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[10-Dec-2026 22:44:02 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Database connection failed (31.220.77.166:3306). Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php:52
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\models\BaseModel.php(11): Database::getConnection()
+#1 F:\Work\Freelancer\Icecream\App\billapp\backend\controllers\PurchasingController.php(10): BaseModel->__construct()
+#2 F:\Work\Freelancer\Icecream\App\billapp\backend\index.php(91): PurchasingController->__construct()
+#3 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once('F:\\Work\\Freelan...')
+#4 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php on line 52
+[10-Dec-2026 22:44:07 Asia/Kolkata] Database connection failed for 31.220.77.166 on port 3306: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[10-Dec-2026 22:44:07 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Database connection failed (31.220.77.166:3306). Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php:52
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\models\BaseModel.php(11): Database::getConnection()
+#1 F:\Work\Freelancer\Icecream\App\billapp\backend\controllers\InventoryController.php(10): BaseModel->__construct()
+#2 F:\Work\Freelancer\Icecream\App\billapp\backend\index.php(98): InventoryController->__construct()
+#3 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once('F:\\Work\\Freelan...')
+#4 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php on line 52
+[10-Dec-2026 22:44:13 Asia/Kolkata] Database connection failed for 31.220.77.166 on port 3306: SQLSTATE[HY000] [2002] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+[10-Dec-2026 22:44:13 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Database connection failed (31.220.77.166:3306). Error: SQLSTATE[HY000] [2002] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php:52
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\models\BaseModel.php(11): Database::getConnection()
+#1 F:\Work\Freelancer\Icecream\App\billapp\backend\controllers\ProductionController.php(10): BaseModel->__construct()
+#2 F:\Work\Freelancer\Icecream\App\billapp\backend\index.php(104): ProductionController->__construct()
+#3 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once('F:\\Work\\Freelan...')
+#4 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php on line 52
+[10-Dec-2026 22:44:19 Asia/Kolkata] Database connection failed for 31.220.77.166 on port 3306: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[10-Dec-2026 22:44:19 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Database connection failed (31.220.77.166:3306). Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php:52
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\models\BaseModel.php(11): Database::getConnection()
+#1 F:\Work\Freelancer\Icecream\App\billapp\backend\controllers\SalesController.php(10): BaseModel->__construct()
+#2 F:\Work\Freelancer\Icecream\App\billapp\backend\index.php(110): SalesController->__construct()
+#3 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once('F:\\Work\\Freelan...')
+#4 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php on line 52
+[10-Dec-2026 22:44:24 Asia/Kolkata] Database connection failed for 31.220.77.166 on port 3306: SQLSTATE[HY000] [2002] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+[10-Dec-2026 22:44:24 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Database connection failed (31.220.77.166:3306). Error: SQLSTATE[HY000] [2002] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php:52
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\models\BaseModel.php(11): Database::getConnection()
+#1 F:\Work\Freelancer\Icecream\App\billapp\backend\controllers\InvoiceController.php(10): BaseModel->__construct()
+#2 F:\Work\Freelancer\Icecream\App\billapp\backend\index.php(115): InvoiceController->__construct()
+#3 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once('F:\\Work\\Freelan...')
+#4 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php on line 52
+[10-Dec-2026 22:44:30 Asia/Kolkata] Database connection failed for 31.220.77.166 on port 3306: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[10-Dec-2026 22:44:30 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Database connection failed (31.220.77.166:3306). Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php:52
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\models\BaseModel.php(11): Database::getConnection()
+#1 F:\Work\Freelancer\Icecream\App\billapp\backend\controllers\PaymentController.php(10): BaseModel->__construct()
+#2 F:\Work\Freelancer\Icecream\App\billapp\backend\index.php(120): PaymentController->__construct()
+#3 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once('F:\\Work\\Freelan...')
+#4 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php on line 52
+[10-Dec-2026 22:44:35 Asia/Kolkata] Database connection failed for 31.220.77.166 on port 3306: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[10-Dec-2026 22:44:35 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Database connection failed (31.220.77.166:3306). Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php:52
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\models\BaseModel.php(11): Database::getConnection()
+#1 F:\Work\Freelancer\Icecream\App\billapp\backend\controllers\MasterController.php(10): BaseModel->__construct()
+#2 F:\Work\Freelancer\Icecream\App\billapp\backend\index.php(84): MasterController->__construct()
+#3 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once('F:\\Work\\Freelan...')
+#4 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php on line 52
+[10-Dec-2026 22:44:41 Asia/Kolkata] Database connection failed for 31.220.77.166 on port 3306: SQLSTATE[HY000] [2002] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+[10-Dec-2026 22:44:41 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Database connection failed (31.220.77.166:3306). Error: SQLSTATE[HY000] [2002] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php:52
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\models\BaseModel.php(11): Database::getConnection()
+#1 F:\Work\Freelancer\Icecream\App\billapp\backend\controllers\MasterController.php(10): BaseModel->__construct()
+#2 F:\Work\Freelancer\Icecream\App\billapp\backend\index.php(84): MasterController->__construct()
+#3 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once('F:\\Work\\Freelan...')
+#4 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php on line 52
+[10-Dec-2026 22:44:47 Asia/Kolkata] Database connection failed for 31.220.77.166 on port 3306: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[10-Dec-2026 22:44:47 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Database connection failed (31.220.77.166:3306). Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php:52
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\models\BaseModel.php(11): Database::getConnection()
+#1 F:\Work\Freelancer\Icecream\App\billapp\backend\controllers\InventoryController.php(10): BaseModel->__construct()
+#2 F:\Work\Freelancer\Icecream\App\billapp\backend\index.php(98): InventoryController->__construct()
+#3 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once('F:\\Work\\Freelan...')
+#4 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php on line 52
+[10-Dec-2026 22:44:52 Asia/Kolkata] Database connection failed for 31.220.77.166 on port 3306: SQLSTATE[HY000] [2002] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+[10-Dec-2026 22:44:52 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Database connection failed (31.220.77.166:3306). Error: SQLSTATE[HY000] [2002] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php:52
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\models\BaseModel.php(11): Database::getConnection()
+#1 F:\Work\Freelancer\Icecream\App\billapp\backend\controllers\PurchasingController.php(10): BaseModel->__construct()
+#2 F:\Work\Freelancer\Icecream\App\billapp\backend\index.php(91): PurchasingController->__construct()
+#3 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once('F:\\Work\\Freelan...')
+#4 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php on line 52
+[10-Dec-2026 22:44:58 Asia/Kolkata] Database connection failed for 31.220.77.166 on port 3306: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[10-Dec-2026 22:44:58 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Database connection failed (31.220.77.166:3306). Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php:52
+Stack trace:
+#0 F:\Work\Freelancer\Icecream\App\billapp\backend\models\BaseModel.php(11): Database::getConnection()
+#1 F:\Work\Freelancer\Icecream\App\billapp\backend\controllers\ProductionController.php(10): BaseModel->__construct()
+#2 F:\Work\Freelancer\Icecream\App\billapp\backend\index.php(104): ProductionController->__construct()
+#3 F:\Work\Freelancer\Icecream\App\billapp\backend\router.php(11): require_once('F:\\Work\\Freelan...')
+#4 {main}
+  thrown in F:\Work\Freelancer\Icecream\App\billapp\backend\config\database.php on line 52
