@@ -12,7 +12,7 @@
    ```
 3. Verify the API is online:
    ```bash
-   curl http://localhost:8080/api
+   curl http://localhost:8003/api
    ```
    Expected response includes `"status":"ONLINE"`.
 

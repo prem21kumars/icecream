@@ -8,6 +8,8 @@ pipeline {
     }
 
     parameters {
+        string(name: 'GIT_REPO', defaultValue: 'https://github.com/prem21kumars/icecream.git', description: 'Git repository URL')
+        string(name: 'GIT_BRANCH', defaultValue: 'main', description: 'Git branch to deploy')
         choice(
             name: 'DEPLOY_MODE',
             choices: ['docker-local', 'docker-ssh'],
@@ -16,7 +18,7 @@ pipeline {
         string(name: 'REMOTE_HOST', defaultValue: '31.220.77.166', description: 'Remote server IP or hostname (for docker-ssh)')
         string(name: 'REMOTE_USER', defaultValue: 'root', description: 'SSH user on remote server')
         string(name: 'REMOTE_DIR', defaultValue: '/opt/icecream-backend', description: 'Target directory on remote server')
-        string(name: 'APP_PORT', defaultValue: '8080', description: 'Exposed Nginx HTTP port')
+        string(name: 'APP_PORT', defaultValue: '8003', description: 'Exposed Nginx HTTP port')
 
         // Database settings from config/database.php
         string(name: 'DB_HOST', defaultValue: '31.220.77.166', description: 'MySQL host (use "mysql" for local-db profile)')
@@ -35,7 +37,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                checkout scm
+                git branch: params.GIT_BRANCH, url: params.GIT_REPO
             }
         }
 
