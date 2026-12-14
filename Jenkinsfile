@@ -59,14 +59,24 @@ pipeline {
 
         stage('Generate .env') {
             steps {
-                script {
-                    writeFile file: '.env', text: """APP_PORT=${params.APP_PORT}
-DB_HOST=${params.DB_HOST}
-DB_PORT=${params.DB_PORT}
-DB_NAME=${params.DB_NAME}
-DB_USER=${params.DB_USER}
-DB_PASS=${params.DB_PASS}
-"""
+                withEnv([
+                    "ENV_APP_PORT=${params.APP_PORT}",
+                    "ENV_DB_HOST=${params.DB_HOST}",
+                    "ENV_DB_PORT=${params.DB_PORT}",
+                    "ENV_DB_NAME=${params.DB_NAME}",
+                    "ENV_DB_USER=${params.DB_USER}",
+                    "ENV_DB_PASS=${params.DB_PASS}"
+                ]) {
+                    sh '''
+                        cat > .env <<EOF
+APP_PORT=$ENV_APP_PORT
+DB_HOST=$ENV_DB_HOST
+DB_PORT=$ENV_DB_PORT
+DB_NAME=$ENV_DB_NAME
+DB_USER=$ENV_DB_USER
+DB_PASS=$ENV_DB_PASS
+EOF
+                    '''
                 }
             }
         }
