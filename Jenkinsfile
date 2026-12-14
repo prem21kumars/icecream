@@ -19,8 +19,7 @@ pipeline {
         string(name: 'REMOTE_USER', defaultValue: 'root', description: 'SSH user on remote server')
         string(name: 'REMOTE_DIR', defaultValue: '/opt/icecream-backend', description: 'Target directory on remote server')
 
-        // Database settings from config/database.php
-        string(name: 'DB_HOST', defaultValue: '31.220.77.166', description: 'MySQL host (use "mysql" for local-db profile)')
+        // Database settings (connects to mysql-8081 on backend-db-network)
         string(name: 'DB_PORT', defaultValue: '3306', description: 'MySQL port')
         string(name: 'DB_NAME', defaultValue: 'icecream', description: 'MySQL database name')
         string(name: 'DB_USER', defaultValue: 'dbadmin', description: 'MySQL username')
@@ -30,6 +29,7 @@ pipeline {
     environment {
         APP_NAME    = 'icecream-backend'
         APP_PORT    = '8003'
+        DB_HOST     = 'mysql-8081'
         IMAGE_TAG   = "${env.BUILD_NUMBER}"
         SSH_CRED_ID = 'deploy-ssh-key' // Jenkins SSH Username with private key credential ID (for docker-ssh)
     }
@@ -61,7 +61,7 @@ pipeline {
             steps {
                 withEnv([
                     "ENV_APP_PORT=${env.APP_PORT}",
-                    "ENV_DB_HOST=${params.DB_HOST}",
+                    "ENV_DB_HOST=${env.DB_HOST}",
                     "ENV_DB_PORT=${params.DB_PORT}",
                     "ENV_DB_NAME=${params.DB_NAME}",
                     "ENV_DB_USER=${params.DB_USER}",
@@ -103,6 +103,7 @@ EOF
                                     --network icecream-net \
                                     --env-file .env \
                                     ${APP_NAME}:${IMAGE_TAG}
+                                docker network connect backend-db-network icecream-backend || true
                                 docker run -d \
                                     --name icecream-nginx \
                                     --restart unless-stopped \
