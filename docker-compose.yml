@@ -11,8 +11,8 @@ services:
       DB_HOST: ${DB_HOST:-31.220.77.166}
       DB_PORT: ${DB_PORT:-3306}
       DB_NAME: ${DB_NAME:-icecream}
-      DB_USER: ${DB_USER:-dbadmin}
-      DB_PASS: ${DB_PASS:-ChooseANewStrongPassword_2026!}
+      DB_USER: ${DB_USER:-icecream1}
+      DB_PASS: ${DB_PASS:-icecream1}
     volumes:
       - ./uploads:/var/www/html/uploads
       - ./logs:/var/www/html/logs
@@ -41,9 +41,9 @@ services:
     restart: unless-stopped
     environment:
       MYSQL_DATABASE: ${DB_NAME:-icecream}
-      MYSQL_USER: ${DB_USER:-dbadmin}
-      MYSQL_PASSWORD: ${DB_PASS:-ChooseANewStrongPassword_2026!}
-      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-ChooseANewStrongPassword_2026!}
+      MYSQL_USER: ${DB_USER:-icecream1}
+      MYSQL_PASSWORD: ${DB_PASS:-icecream1}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-icecream1}
     ports:
       - "${MYSQL_HOST_PORT:-3306}:3306"
     volumes:

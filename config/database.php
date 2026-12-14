@@ -15,8 +15,8 @@ class Database {
         $dockerHostAvailable = (gethostbyname('mysql') !== 'mysql');
         $host = getenv('DB_HOST') ?: ($dockerHostAvailable ? 'mysql' : '31.220.77.166');
         $dbname = getenv('DB_NAME') ?: 'icecream';
-        $username = getenv('DB_USER') ?: 'dbadmin';
-        $password = getenv('DB_PASS') !== false ? getenv('DB_PASS') : 'ChooseANewStrongPassword_2026!';
+        $username = getenv('DB_USER') ?: 'icecream1';
+        $password = getenv('DB_PASS') !== false ? getenv('DB_PASS') : 'icecream1';
 
         $candidateHosts = [$host];
         if ($dockerHostAvailable && $host !== '31.220.77.166') {

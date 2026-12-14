@@ -22,8 +22,8 @@ pipeline {
         // Database settings (connects to mysql-8081 on backend-db-network)
         string(name: 'DB_PORT', defaultValue: '3306', description: 'MySQL port')
         string(name: 'DB_NAME', defaultValue: 'icecream', description: 'MySQL database name')
-        string(name: 'DB_USER', defaultValue: 'dbadmin', description: 'MySQL username')
-        password(name: 'DB_PASS', defaultValue: 'ChooseANewStrongPassword_2026!', description: 'MySQL password')
+        string(name: 'DB_USER', defaultValue: 'icecream1', description: 'MySQL username')
+        password(name: 'DB_PASS', defaultValue: 'icecream1', description: 'MySQL password')
     }
 
     environment {
