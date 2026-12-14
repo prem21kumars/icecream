@@ -98,6 +98,7 @@ EOF
                                 docker rm -f icecream-backend icecream-nginx || true
                                 docker run -d \
                                     --name icecream-backend \
+                                    --network-alias app \
                                     --restart unless-stopped \
                                     --network icecream-net \
                                     --env-file .env \
@@ -150,6 +151,9 @@ EOF
                             sleep 2
                         done
                         echo "Health check failed!"
+                        docker ps -a --filter "name=icecream-" || true
+                        docker logs --tail 30 icecream-nginx || true
+                        docker logs --tail 30 icecream-backend || true
                         exit 1
                     """
                 }
