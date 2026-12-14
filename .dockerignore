@@ -7,6 +7,7 @@ logs/*.log
 uploads/*
 !uploads/.gitkeep
 !logs/.gitkeep
-deploy/
+deploy/DEPLOY.md
+deploy/nginx/icecream-api.conf
 Jenkinsfile
 *.md

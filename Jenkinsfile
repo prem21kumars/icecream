@@ -53,6 +53,7 @@ pipeline {
         stage('Build Docker Image') {
             steps {
                 sh "docker build -t ${APP_NAME}:${IMAGE_TAG} -t ${APP_NAME}:latest ."
+                sh "docker build -f deploy/nginx/Dockerfile -t icecream-nginx:${IMAGE_TAG} -t icecream-nginx:latest ."
             }
         }
 
@@ -74,10 +75,31 @@ DB_PASS=${params.DB_PASS}
             steps {
                 script {
                     if (params.DEPLOY_MODE == 'docker-local') {
-                        sh '''
-                            docker compose down --remove-orphans || true
-                            docker compose up -d --build
-                        '''
+                        sh """
+                            if docker compose version >/dev/null 2>&1; then
+                                docker compose down --remove-orphans || true
+                                docker compose up -d --build
+                            elif command -v docker-compose >/dev/null 2>&1; then
+                                docker-compose down --remove-orphans || true
+                                docker-compose up -d --build
+                            else
+                                echo "Docker Compose not installed; deploying directly with docker CLI..."
+                                docker network create icecream-net || true
+                                docker rm -f icecream-backend icecream-nginx || true
+                                docker run -d \
+                                    --name icecream-backend \
+                                    --restart unless-stopped \
+                                    --network icecream-net \
+                                    --env-file .env \
+                                    ${APP_NAME}:${IMAGE_TAG}
+                                docker run -d \
+                                    --name icecream-nginx \
+                                    --restart unless-stopped \
+                                    --network icecream-net \
+                                    -p ${params.APP_PORT}:80 \
+                                    icecream-nginx:${IMAGE_TAG}
+                            fi
+                        """
                     } else {
                         sshagent(credentials: [SSH_CRED_ID]) {
                             sh """
@@ -104,9 +126,14 @@ DB_PASS=${params.DB_PASS}
                 script {
                     def targetHost = (params.DEPLOY_MODE == 'docker-local') ? 'localhost' : params.REMOTE_HOST
                     sh """
-                        echo "Waiting for API on http://${targetHost}:${params.APP_PORT}/api ..."
+                        echo "Waiting for API on port ${params.APP_PORT}..."
                         for i in \$(seq 1 15); do
-                            if curl -fsS "http://${targetHost}:${params.APP_PORT}/api" | grep -q '"status":"ONLINE"'; then
+                            if [ "${params.DEPLOY_MODE}" = "docker-local" ] && docker network inspect icecream-net >/dev/null 2>&1; then
+                                if docker run --rm --network icecream-net curlimages/curl:8.7.1 -fsS "http://icecream-nginx/api" | grep -q '"status":"ONLINE"'; then
+                                    echo "Health check passed! External URL: http://${params.REMOTE_HOST}:${params.APP_PORT}/api"
+                                    exit 0
+                                fi
+                            elif curl -fsS "http://${targetHost}:${params.APP_PORT}/api" | grep -q '"status":"ONLINE"'; then
                                 echo "Health check passed!"
                                 exit 0
                             fi
