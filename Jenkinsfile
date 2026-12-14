@@ -18,7 +18,6 @@ pipeline {
         string(name: 'REMOTE_HOST', defaultValue: '31.220.77.166', description: 'Remote server IP or hostname (for docker-ssh)')
         string(name: 'REMOTE_USER', defaultValue: 'root', description: 'SSH user on remote server')
         string(name: 'REMOTE_DIR', defaultValue: '/opt/icecream-backend', description: 'Target directory on remote server')
-        string(name: 'APP_PORT', defaultValue: '8003', description: 'Exposed Nginx HTTP port')
 
         // Database settings from config/database.php
         string(name: 'DB_HOST', defaultValue: '31.220.77.166', description: 'MySQL host (use "mysql" for local-db profile)')
@@ -30,6 +29,7 @@ pipeline {
 
     environment {
         APP_NAME    = 'icecream-backend'
+        APP_PORT    = '8003'
         IMAGE_TAG   = "${env.BUILD_NUMBER}"
         SSH_CRED_ID = 'deploy-ssh-key' // Jenkins SSH Username with private key credential ID (for docker-ssh)
     }
@@ -60,7 +60,7 @@ pipeline {
         stage('Generate .env') {
             steps {
                 withEnv([
-                    "ENV_APP_PORT=${params.APP_PORT}",
+                    "ENV_APP_PORT=${env.APP_PORT}",
                     "ENV_DB_HOST=${params.DB_HOST}",
                     "ENV_DB_PORT=${params.DB_PORT}",
                     "ENV_DB_NAME=${params.DB_NAME}",
@@ -107,7 +107,7 @@ EOF
                                     --name icecream-nginx \
                                     --restart unless-stopped \
                                     --network icecream-net \
-                                    -p ${params.APP_PORT}:80 \
+                                    -p ${APP_PORT}:80 \
                                     icecream-nginx:${IMAGE_TAG}
                             fi
                         """
@@ -137,14 +137,14 @@ EOF
                 script {
                     def targetHost = (params.DEPLOY_MODE == 'docker-local') ? 'localhost' : params.REMOTE_HOST
                     sh """
-                        echo "Waiting for API on port ${params.APP_PORT}..."
+                        echo "Waiting for API on port ${APP_PORT}..."
                         for i in \$(seq 1 15); do
                             if [ "${params.DEPLOY_MODE}" = "docker-local" ] && docker network inspect icecream-net >/dev/null 2>&1; then
                                 if docker run --rm --network icecream-net curlimages/curl:8.7.1 -fsS "http://icecream-nginx/api" | grep -q '"status":"ONLINE"'; then
-                                    echo "Health check passed! External URL: http://${params.REMOTE_HOST}:${params.APP_PORT}/api"
+                                    echo "Health check passed! External URL: http://${params.REMOTE_HOST}:${APP_PORT}/api"
                                     exit 0
                                 fi
-                            elif curl -fsS "http://${targetHost}:${params.APP_PORT}/api" | grep -q '"status":"ONLINE"'; then
+                            elif curl -fsS "http://${targetHost}:${APP_PORT}/api" | grep -q '"status":"ONLINE"'; then
                                 echo "Health check passed!"
                                 exit 0
                             fi
